@@ -1,0 +1,73 @@
+{
+  "name": "ccusage-monitor",
+  "version": "1.3.0",
+  "description": "Automated CLI tool for syncing Claude AI usage data to CCUsage Monitor platform - track costs, tokens, and analytics",
+  "main": "index.js",
+  "bin": {
+    "ccusage-monitor": "./bin/cli.js"
+  },
+  "scripts": {
+    "test": "echo \"No tests configured\" && exit 0",
+    "install-service": "./scripts/install-service.sh",
+    "start:pm2": "pm2 start ecosystem.config.js",
+    "stop:pm2": "pm2 stop ccusage-monitor",
+    "logs:pm2": "pm2 logs ccusage-monitor"
+  },
+  "keywords": [
+    "claude",
+    "claude-ai",
+    "claude-code",
+    "anthropic",
+    "usage",
+    "monitoring",
+    "analytics",
+    "cost-tracking",
+    "token-tracking",
+    "sync",
+    "cli",
+    "automation",
+    "background-sync",
+    "usage-monitor",
+    "ai-monitoring"
+  ],
+  "author": "CCUsage Team <support@ccusage-monitor.com>",
+  "contributors": [
+    "Shreyas Gujjar <shreyasshivajirao@gmail.com>"
+  ],
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ccusage/ccusage-monitor.git"
+  },
+  "homepage": "https://www.ccusage-monitor.com",
+  "bugs": {
+    "url": "https://github.com/ccusage/ccusage-monitor/issues",
+    "email": "support@ccusage-monitor.com"
+  },
+  "license": "MIT",
+  "engines": {
+    "node": ">=14.0.0",
+    "npm": ">=6.0.0"
+  },
+  "files": [
+    "bin/",
+    "lib/",
+    "scripts/",
+    "index.js",
+    "LICENSE",
+    "README.md",
+    "CHANGELOG.md"
+  ],
+  "publishConfig": {
+    "access": "public",
+    "registry": "https://registry.npmjs.org/"
+  },
+  "dependencies": {
+    "axios": "^1.11.0",
+    "chalk": "^4.1.2",
+    "commander": "^14.0.0",
+    "cron": "^4.3.3",
+    "fs-extra": "^11.3.1",
+    "glob": "^11.0.3",
+    "node-cron": "^4.2.1"
+  }
+}
